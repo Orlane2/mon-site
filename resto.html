@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="bootstrap/bootstrap-icons.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MON RESTAURANT</title>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-light"> 
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarContent" aria-controls="navbarContent"
+            aria-expanded="false" aria-label="toggle-navigation">
+            <span class="navbar-toggler-icon"></span>    
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContent" >
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#equipe">Notre Equipe</a></li>
+                <li class="nav-item"><a class="nav-link" href="#plats">Nos plats</a></li>
+                <li class="nav-item"><a class="nav-link" href="#boissons"> Nos Boissons</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Reservation">Reservation</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Avis">Avis</a></li>
+                <li class="nav-item"><a class="nav-link" href="#footer">Footer</a></li>
+        </div>
+        </div>
+    </nav>
+    <section id="about">
+        <div class="container">
+            <div class="profile-picture">
+                <img src="images/logo_restau.jpg" alt="logo-resto">
+            </div>
+            <div class="">
+                <h2 style="color: purple; bottom: 0; right: 0;" > <center>MADE IN CAMEROON</center></h2>
+            </div>
+            <div class="tele" style=" height: 50px;">
+
+                <h3 style="color: chocolate;"><i class="bi bi-telephone-fill">&nbsp; Appelez-nous: +237.675.974.240</i> </h3>
+            </div>
+            <div class="container-fluid" >
+                <img src="images/cropped-Liste-de-Cuisine-Camerounaise.jpg" class="d-block mx-auto" alt="IMAGES_ACCEUIL">
+            </div>
+            <div class="Boisson">
+                <p class="Boisson-nom">Welcome in the best fast food of DLA</p>
+                <p class="Boisson-nom">Miam miam !!!If you like food we are in the good place </p>
+            </div>      
+        </div>
+    <header>
+            <h2 class="text-center mb-4 ">Notre Restaurant en Images</h2>
+            <!--Caroussel di'aes du resto-->
+        <div id="carouselResto" class="carousel slide mb-4" data-bs-ride="carousel" data-bs-interval="4000" style="max-width: 700px;
+            margin: auto;">
+            <div class="carousel-inner" >
+                <div class="carousel-item active text-center" >
+                    <img src="images/RESTO_africain_lille-1024x768 (1).jpg" class="d-block w-100 zoomable" 
+                    alt="imges resto" style="cursor: pointer;">    
+                </div>
+                <div class="carousel-item ">
+                    <img src="images/salle-tres-chaleureuse.jpg" class="d-block w-100 zoomable" 
+                    alt="imgesrrresto" style="cursor: pointer;">    
+                </div>
+                <div class="carousel-item">
+                    <img src="images/inter.jpg"  class="d-block w-100 zoomable"
+                     alt="salle interne" style="cursor: pointer;">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/IMG-20250428-WA0004.jpg"  class="d-block w-100 zoomable"
+                     alt="salle interne" style="cursor: pointer;">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/business-plan-caviste.jpg"  class="d-block w-100 zoomable"
+                     alt="Notre mini Cave" style="cursor: pointer;">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/Dc14JT-X0AAlxfd.jpg"  class="d-block w-100 zoomable"
+                     alt="Ideal pour les reunions" style="cursor: pointer;">
+                </div>           
+            </div>
+            <!--fleches de nav-->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselResto" 
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselResto" 
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+            <!--modals pour zoomer l'image-->
+            <div class="madal fade " id="imageModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <img id="zoomedimage" src="" class="w-100" alt="Zoom d'images">
+                    </div>
+                </div>
+        </div>
+    </header>
+    <section class="py-5- section-equipe" id="equipe">
+        <div class="container">
+            <h2 class="text-center mb-5">Decouvrez Notre Equipe</h2>
+            <div class="row justify-content-center">
+                <!--chef -->
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center chef-card">
+                        <img src="images/chef1.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">Chef Abdoul</h5>
+                            <p class="card-text">Aucune saveures africaines ne lui ait secretes:c'est le meilleur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="images/cop.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">KENNE&AMOUGOU</h5>
+                            <p class="card-text">Notre Duo Ideal:Avec eux aucuns vins ne vous sera inconnus</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="images/cop2.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">Mbidkoka&Fanta</h5>
+                            <p class="card-text">Notre couple de cuisines:tout leurs pas sont faits d'amours et avec passion</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="images/ali.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">ALIBAL </h5>
+                            <p class="card-text">Avec lui n'ayez crainte livraisons assurez en moins de deux!!!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="images/cop3.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">Nos serveurs </h5>
+                            <p class="card-text">Nos serveurs: plus que des experts</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow-sm h-100 text-center">
+                        <img src="images/mire.jpg" class="rounded-circle mx-auto mt-4"  alt="notre1st">
+                        <div class="card-body">
+                            <h5 class="card-title">ADENGUE </h5>
+                            <p class="card-text">Notre Douce hotesse de cuisine:On l'adore et vous bientot</p>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </section>
+    <section id="Menu">
+        <div class="purple-divider">
+            <div class="heading">
+                <h2 class="menu-du-jour">Menu</h2>
+                <p>Sentez vous libre d'observer et commandez</p>
+            </div>
+            <div class="container">
+                <div class="grid-container">
+                    <div class="item">
+                        <img src="images/bongo.jpg" alt="Sauce-ebene">
+                        <p class="price">2500F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/fufu-pistache.jpg" alt="fufu-pistache">
+                        <p class="price">3000F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/okok sucre.jpeg" alt="okok">
+                        <p class="price">3500F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/ndolet crevettes.jpeg" alt="ndolet">
+                        <p class="price">3000F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/net de pistche.jpg" alt="met-pistache">
+                        <p class="price">5500F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/Le-Sanga.jpg" alt="Le-Sanga">
+                        <p class="price">5000F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/Water_fufu and Ero.jpeg" alt="Ero">
+                        <p class="price">2500F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/poulet dg.jpg" alt="poulet">
+                        <p class="price">3000F</p>
+                    </div>
+                    <div class="item">
+                        <img src="images/met-arachides.jpg" alt="met-arachides">
+                        <p class="price">2500F</p>
+                    </div>
+                    <div class="item"> 
+                        <img src="images/Taro_west Cameroon.jpeg" alt="Taro_west">
+                        <p class="price">3000F</p>
+                    </div>
+                   <div class="item">
+                    <img src="images/Pilé pomme.jpeg" alt="pomme">
+                        <p class="price">3000F</p>
+                </div>
+                    <div class="item">
+                        <img src="images/koki.jpeg" alt="koki">
+                        <p class="price">2500F</p>
+                    </div>   
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="Nos-plats" id="plats">
+        <div class="container">
+         <div id="nosplats">
+            <h2 class="monplat">Nos plats</h2>
+         </div>
+        </div>
+        <div class="plat" data-nom="Mbongo tchobi & plantain" data-prix="2500" id="menu">
+            <img src="images/bongo.jpg" alt="bongo" class="plat-image">
+            <p class="plat-name">Mbongo tchobi & plantain</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="COUSCOUS de manioc & Graines de gourges" data-prix="3000">
+            <img src="images/fufu-pistache.jpg" alt="fufu-pistache" class="plat-image">
+            <p class="plat-name">COUSCOUS de manioc & Graines de gourges</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="OkOK sucre accompagnes du sompteux baton de manioc" data-prix="3500">
+            <img src="images/okok sucre.jpeg" alt="okok" class="plat-image">
+            <p class="plat-name">OkOK sucre accompagnes du sompteux baton de manioc</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Ndolet aux ecrivisses & plantain" data-prix="3000">
+            <img src="images/ndolet crevettes.jpeg" alt="ndolet" class="plat-image">
+            <p class="plat-name">Ndolet aux ecrivisses & plantain</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Graines de gourges & baton" data-prix="5500"> 
+            <img src="images/net de pistche.jpg" alt="met-pistache" class="plat-image">
+            <p class="plat-name">Graines de gourges & baton</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Du mais et des legumes le Sanga" data-prix="5000">
+            <img src="images/Le-Sanga.jpg" alt="Le-Sanga" class="plat-image">
+            <p class="plat-name">Du mais et des legumes"le Sanga"</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Specialite south EstWater_fufu and Ero" data-prix="2500"> 
+            <img src="images/Water_fufu and Ero.jpeg" alt="Water_fufu" class="plat-image">
+            <p class="plat-name">Specialite south Est"Water_fufu and Ero"</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Poulet & plantain DG" data-prix="3000">
+            <img src="images/poulet dg.jpg" alt="poulet" class="plat-image">
+            <p class="plat-name">Poulet & plantain"DG"</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat"  data-nom="plus qu'un met  le FIAONDO pattes d'arachides & Baton de manioc" data-prix="2500">
+            <img src="images/met-arachides.jpg" alt="met-arachides" class="plat-image">
+            <p class="plat-name">plus qu'un met "le FIAONDO" pattes d'arachides & Baton de manioc</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="Taro & Sauce-jaune" data-prix="3000">
+            <img src="images/Taro_west Cameroon.jpeg" alt="Taro_west" class="plat-image">
+            <p class="plat-name">Taro & Sauce-jaune</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat"  data-nom="Pile pomme" data-prix="3000">
+            <img src="images/Pilé pomme.jpeg" alt="Pilé" class="plat-image">
+            <p class="plat-name">Pile pomme</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        <div class="plat" data-nom="koki & plantain" data-prix="2500"> 
+            <img src="images/koki.jpeg" alt="koki" class="plat-image">
+            <p class="plat-name">koki & plantain</p>
+            <button class="ajouter-btn">Ajouter</button>
+        </div>
+        
+        <h3>Ma commande:</h3>
+        <ul id="panier">
+        <!--les plats vont apparaitres ici-->
+        </ul>
+    </section>
+    <section class="Boissons" id="boissons">
+
+        <h2 class="section-title">Nos Boissons</h2>
+        <div class="Boissons-liste">
+            <div class="grid-container">
+                <div class="plat" data-nom="Jus naturels frais" data-prix="2000f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/soft.jpg" alt="jus nature">
+                <p class="Boisson-nom">Jus naturels frais: le bocal</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="hmmm!! made in cameroun nos brasseries" data-prix="1445">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/brasseries 3.jpg" alt="jus nature">
+                <p class="Boisson-nom">hmmm!! made in cameroun "nos brasseries"</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="Jus frais fait maison" data-prix="2000f ">
+                <img style="width: 180px;height: 150px;border-radius: 8px; object-fit: cover;" src="images/jusdefruit.jpg" alt="jus nature">
+                <p class="Boisson-nom">Jus frais fait maison</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="plus de saveurs" data-prix="1500f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/boissons.png" alt="jus nature">
+                <p class="Boisson-nom">plus de saveurs</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="Notre Bissap" data-prix="1000f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/Folere-Drink-thumbnail.jpg" alt="folere nature">
+                <p class="Boisson-nom">Notre Bissap</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="Du vin pour vos papilles" data-prix="8500f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/image-45.png" alt="jus nature">
+                <p class="Boisson-nom">Du vin pour vos papilles:slmt en bouteille</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="Pas d'inquietude : Pour nos Diabetiques sentez vous libre" data-prix="2500f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/easy-bioton-9-03.jpg" alt="jus nature">
+                <p class="Boisson-nom">Pas d'inquietude : Pour nos Diabetiques sentez vous libre</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+            <div class="plat" data-nom="Du jus de Baobab frais" data-prix="1500f ">
+                <img style="width: 180px;height: 200px;border-radius: 8px; object-fit: cover;" src="images/dreams-baobab-450x643.png" alt="jus nature">
+                <p class="Boisson-nom">Du jus de Baobab frais</p>
+                <button class="ajouter-btn">Ajouter</button>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section class="reservation" id="Reservation">
+        <h2>Reserver une table ou Commander</h2>
+        <form class="reservation-form">
+            <div class="form-group">
+                <input type="text" id="nom" name="nom" required
+                placeholder="">
+                <label for="nom">Nom complet</label>
+            </div>
+            <div class="form-group">
+                <input type="email" id="email" name="email" required
+                placeholder="">
+                <label for="email">Address e-mail</label>
+            </div>
+            <div class="form-group">
+                <input type="tel" id="telephone" name="telephone" required
+                placeholder="">
+                <label for="telephone">Numero de telephone</label>
+            </div>
+            <div class="form-group">
+                <input type="date" id="date" name="date" required
+                placeholder="">
+                <label for="date">Date</label>
+            </div>
+            <div class="form-group">
+                <input type="time" id="time" name="time" required
+                placeholder="">
+                <label for="time">Heure(si reservation)</label>
+            </div>
+
+            <div class="form-group">
+                <input type="number" id="personnes" name="personnes" required
+                placeholder="">
+                <label for="personnes">Nombres de personnes</label>
+            </div>
+            <div class="form-group">
+                <select id="service" name="service" required>
+                    <option value="disabled select hidden">Choississez un service</option>
+                    <option value="reservation">Reservation sur place</option>
+                    <option value="commande">Commande en ligne</option>
+                    <option value="livraison">Livraison</option>
+                </select>
+                <label for="service">Type de service</label>
+            </div>
+            <div class="form-group">
+                <textarea name="message" id="message" rows="4" placeholder="">                    
+                </textarea>
+                <label for="message">Details/Commandes</label>
+            </div>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <section class="comande">
+        <p id="total">Total:0F</p>
+    </section>
+    <section class="avis" id="Avis">
+        <div class="container">
+            <h2 class="text-center mb-4">Ce que pensent nos clients</h2>
+            <div id="avis-list" class="mb-4"></div>
+            <div class="card p-4 mb-3">
+                <h4 class="mb-3">Laisser un avis</h4>
+                <form id="avis-form">
+                    <div class="mb-3">
+                        <input type="text" id="nom-client" class="form-control" placeholder="Votre nom" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Votre note:</label>
+                        <div id="etoiles" class="d-flex gap-2">
+                            <span class="etoile" data-note="1">&#9733</span>
+                            <span class="etoile" data-note="2">&#9733</span>
+                            <span class="etoile" data-note="3">&#9733</span>
+                            <span class="etoile" data-note="4">&#9733</span>
+                            <span class="etoile" data-note="5">&#9733</span>
+                        </div>
+                    </div>
+                    <input type="hidden" id="note-client" value="0">
+                    <div class="mb-3">
+                        <textarea  id="message-client" class="form-control" placeholder="Votre avis " rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+            <button id="reset-avis" value="btn btn-danger">Reinitialiser les avis</button>
+        </div>
+    </section>
+    <footer class="footer-custom text-white pt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <p style="color: white;">Adresse:Akwa carrefour la soudanaise,Douala </p>
+                    <p style="color: white;">telephone:+237 675 974 240</p>
+                    <p style="color: white;">Email:Noellelembe07@gmail.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Liens Utiles</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#Menu" class="text-white">Menu</a></li>
+                        <li><a href="#reservation" class="text-white">Reservation</a></li>
+                        <li><a href="#avis" class="text-white">Avis clients</a></li>
+                    </ul>
+                </div>
+                <!--nos RS-->
+                <div class="col-md-4 mb-4">
+                    <h5>Suivez-nous</h5>
+                    <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white me-3"><i class="bi bi-twitter-x"></i></a>                   
+                </div>
+            </div>
+            <hr class="bg-white">
+            <p class="text-center">&copy;2025 MonRestaurant. Tout droits reserver</p>
+        </div>
+    </footer>
+    <a href="#" class="btn btn-scroll-top" id="scrollTopBtn">
+        <i style="background-color: aliceblue;color: blueviolet;" class="bi bi-arrow-up"></i>
+    </a>
+    <script src="script.js">  
+    </script>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
