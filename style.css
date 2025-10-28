@@ -1,0 +1,474 @@
+body{
+    background-image: url(images/lovepik-hot-pot-restaurant-opening-poster-background-image_605719572.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    text-align: center;
+    background-attachment: fixed;
+}
+body p{
+    font-size: 1.1em;
+    padding: 15px;
+    color: orange;
+    font-weight: bold;
+}
+/* Nav*/
+#about .tele{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    right: 30px;
+    height: 200px;
+    margin-bottom: 30px;
+}
+
+
+/*menu*/
+#Menu{
+    background: #2c2c2c;
+}
+#Menu .heading h2{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+    background-color:orange;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition:transform 0.3s ease ;
+}
+.para p{
+    color:#2c2c2c;
+}
+    
+.menu-du-jour:hover{
+    transform: scale(1.1);
+    color: purple;
+    text-decoration: underline;
+}
+.heading p{
+
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+
+.item{
+    background: linear-gradient(135deg,#1f1f1f,#2c2c2c);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+.item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.7);
+
+}
+.item img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+.item img:hover{
+    transform: scale(1.1);
+}
+.price{
+    position: absolute;
+    bottom: 10px;
+    background: rgba(255, 165, 0, 0.9);
+    padding: 5px 10px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.item:hover .price{
+    opacity: 1;
+}
+
+/* section des plats*/
+
+.ajouter-btn{
+    background-color: #e67e22;
+}
+
+.Nos-plats{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 0;
+    background-color: #333;
+    margin-top: 20px;
+}
+
+.plat{
+   text-align: center;
+    margin: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    width: 250px;
+}
+.plat:hover{
+    transform: scale(1.05);
+}
+.plat-image{
+    width: 100%;
+    height: auto;
+    border-bottom: 2px solid #333;
+}
+.plat-name{
+    font-size: 1.2em;
+    color: #333;
+    padding: 10px;
+    background-color: #f4f4f9;
+    border-top:2px solid #333 ;
+}
+.Nos-plats h2{
+    
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+    background-color:orange;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition:transform 0.3s ease ;
+    
+}
+#nosplats h2:hover{
+    transform: scale(1.1);
+    color: purple;
+    text-decoration: underline;
+}
+
+/* nos boissons*/
+.boissons{
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+#boissons h2:hover{
+    transform: scale(1.1);
+    color: purple;
+    text-decoration: underline;
+}
+.boissons-liste{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.section-title{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+    background-color:orange;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition:transform 0.3s ease ;
+}
+.boisson img{
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+   
+p{
+    font-size: 1.1em;
+    padding: 15px;
+    color: orange;
+    font-weight: bold;
+}
+
+
+/*responsive*/
+*{
+    box-sizing: border-box;
+}
+ body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+ }
+ img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+ }
+ .container, .section, .grid{
+    width: 100%;
+    padding: 100px;
+    box-sizing: border-box;
+ }
+
+ 
+    @media screen and(max-width:768px){
+        .grid{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .item{
+            width: 90% !important;
+        }
+    }
+
+    /*Reservation*/
+    .reservation{
+        background-color: #fff7f0;
+        padding: 50px 20px;
+        text-align: center;
+        
+
+    }
+    .reservation h2{
+        
+        margin-bottom: 30px;
+        font-size: 2rem;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+        background-color:orange;
+        text-transform: uppercase;
+        text-align: center;
+        font-family: 'cursive', sans-serif;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        transition:transform 0.3s ease ;
+    }
+    .reservation h2:hover{
+        transform: scale(1.1);
+        color: purple;
+        text-decoration: underline;
+    }
+    .reservation-form{
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .form-group{
+        position: relative;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea{
+        width: 100%;
+        padding: 14px 10px;
+        font-size: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background: transparent;
+        outline: none;
+    }
+    .form-group label{
+        position: absolute;
+        top: 14px;
+        left: 12px;
+        color: #999;
+        pointer-events: none;
+        transition: 0.3s ease;
+        background-color: #fff7f0;
+        padding: 0 5px;
+    }
+    .form-group input:focus + label,
+    .form-group input:not(:placeholder-shown) + label,
+    .form-group select:focus + label,
+    .form-group select:valid + label,
+    .form-group textarea:focus + label,
+    .form-group textarea:not(:placeholder-shown) + label{
+        top: -10px;
+        left: 8px;
+        font-size: 0.8rem;
+        color: #d35400;
+    }
+    ,
+    .reservation-form button{
+        background-color: #d35400;
+        color: wheat;
+        padding: 14px;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+    .reservation-form button;:hover{
+        background-color: #e67e22;
+    }
+    .reservation button{
+    background-color: #d35400;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.carousel-item img{
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+#carouselResto.carousel-control-prev,{
+    left:-50px;
+}
+#carouselResto.carousel-control-next{
+    right: -40px;
+}
+#carouselResto{
+    position: relative;
+    overflow: visible;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: #d35400;
+    border-radius: 50%;
+    padding: 10px;
+}
+/*l'equipe*/
+#equipe h2{
+padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+    background-color:orange;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition:transform 0.3s ease ;
+}
+h2:hover{
+    transform: scale(1.1);
+    color: purple;
+    text-decoration: underline;
+}
+#equipe img{
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    background: #2c2c2c;
+    padding: 5px;
+}
+.section-equipe{
+    background-color: #333;
+}
+.chef-text{
+    background-color: #1f1f1f;
+    padding: 1rem;
+    border-radius: 0 0 8px 8px;
+}
+.chef-card{
+    background-color: #2c2c2c;
+}
+/**/
+header h2{
+    margin-bottom: 30px;
+        font-size: 2rem;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+        background-color:orange;
+        text-transform: uppercase;
+        text-align: center;
+        font-family: 'cursive', sans-serif;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        transition:transform 0.3s ease ;
+}
+h2:hover{
+    transform: scale(1.1);
+    color: purple;
+    text-decoration: underline;
+}
+
+/*section avis*/
+
+.section h2{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 110px rgba(255, 165, 0, 0.9);
+    background-color:orange;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'cursive', sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition:transform 0.3s ease ;
+}
+
+.avis-section {
+    background-color: #2c2c2c;
+}
+#avis-list .card{
+background-color: #fff;
+border-left: 4px solid #ffa500;
+}
+#avis-form textarea{
+resize: none;
+}
+.etoile{
+    font-size: 1.8rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.etoile-active{
+    color: #ffa500;
+}
+/*footer*/
+.footer-custom{
+    background-color: #2c2c2c;
+}
+
+footer h5{
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+.btn-scroll-top{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #ffa500;
+    color: orangered;
+    padding: 10px 12px;
+    border-radius: 50%;
+    display: none;
+    z-index: 999;
+    box-shadow: 0 4px 6px rgba(255, 165, 0, 0.9);
+    transition: background-color 0.3s ease;
+}
+.btn-scroll-top:hover{
+    background-color: #e69500;
+}
